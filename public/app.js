@@ -461,7 +461,7 @@ function drawMenu() {
     h('div', { class: 'big-num' }, pad2(entry.n)),
     h('div', { class: 'menu-title' }, en(entry.title)),
     h('ul', { class: 'notes', dir: 'ltr' }, entry.notes.map((n) => h('li', null, n))),
-    entry.available ? null : h('p', { class: 'avail-note' }, 'This session is not available: its exercise files are missing from the installed program.'),
+    entry.available ? null : h('p', { class: 'avail-note' }, entry.reason || 'This session is not available.'),
     h('div', { class: 'menu-actions' },
       entry.available ? h('button', { class: 'btn-red', type: 'button', onclick: () => startLesson(entry.id, false) }, resumable ? 'Start over' : 'Start') : null,
       entry.available && resumable ? h('button', { class: 'btn-red', type: 'button', onclick: () => startLesson(entry.id, true) }, 'Continue') : null),

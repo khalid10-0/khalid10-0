@@ -23,9 +23,10 @@ await page.evaluate(() => localStorage.clear());
 const results = [];
 for (const entry of index.filter((l) => l.n >= FROM && l.n <= TO)) {
   const lesson = JSON.parse(fs.readFileSync(`public/data/lesson${entry.id}.json`, 'utf8'));
-  const audioDe = {}, enDe = {}, deEn = {}, kAns = {}, cAns = {};
+  const audioDe = {}, enDe = {}, deEn = {}, kAns = {}, cAns = {}, matchEn = {};
   for (const d of lesson.drills) {
     for (const o of [...(d.sets || []).flat(), ...(d.lines || [])]) { if (o.audio && o.de) audioDe[o.audio] = o.de; if (o.en && o.de) { (enDe[o.en] ||= []).push(o.de); deEn[o.de] = o.en; } }
+    if (d.type === 'B' || d.type === 'M') for (const o of d.sets.flat()) matchEn[o.de] = o.en;
     for (const q of d.questions || []) kAns[q.text] = q.answer;
     for (const it of d.items || []) cAns[it.word] = it.answer;
   }
@@ -65,7 +66,7 @@ for (const entry of index.filter((l) => l.n >= FROM && l.n <= TO)) {
       const left = await page.$$eval('.tile:nth-child(n)', (els) => els.filter((e) => e.closest('.col') && e.closest('.col').parentElement.firstElementChild === e.closest('.col')).map((e) => e.textContent));
       for (const de of left) {
         await page.click(`.col:first-child .tile:text-is("${de.replace(/"/g, '\\"')}")`);
-        await page.click(`.col:last-child .tile:text-is("${(deEn[de] || '').replace(/"/g, '\\"')}")`);
+        await page.click(`.col:last-child .tile:text-is("${(matchEn[de] || '').replace(/"/g, '\\"')}")`);
       }
       await page.click('.abtn.next');
     } else {
