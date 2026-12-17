@@ -1,6 +1,6 @@
 # Conformance report — web app vs. original Fluenz German 2 files
 
-Generated: 2026-12-17T17:58:30.996Z
+Generated: 2026-12-17T19:29:34.177Z
 
 Each lesson is compared against the original XML (read with an independent parser): drill list/order/types/instructions, number and order of items, every text string, every audio/image/video link.
 
@@ -38,99 +38,3 @@ Each lesson is compared against the original XML (read with an independent parse
 | 30 | General Review Session | MATCH | 13 | 457 | 298 | 15 |
 
 ## Details
-### Lesson 6 — Review Session
-- video not converted yet: media/0601/video/dialog.mp4
-- video not converted yet: media/0601/video/outro.mp4
-### Lesson 7 — A game at the stadium
-- video not converted yet: media/0701/video/intro.mp4
-- video not converted yet: media/0701/video/dialog.mp4
-- video not converted yet: media/0701/video/outro.mp4
-### Lesson 8 — Buying plane tickets to Cologne
-- video not converted yet: media/0801/video/intro.mp4
-- video not converted yet: media/0801/video/dialog.mp4
-- video not converted yet: media/0801/video/outro.mp4
-### Lesson 9 — What did you do yesterday?
-- video not converted yet: media/0901/video/intro.mp4
-- video not converted yet: media/0901/video/dialog.mp4
-- video not converted yet: media/0901/video/outro.mp4
-### Lesson 10 — Where’s Julia?
-- video not converted yet: media/1001/video/intro.mp4
-- video not converted yet: media/1001/video/dialog.mp4
-- video not converted yet: media/1001/video/outro.mp4
-### Lesson 11 — Review Session
-- video not converted yet: media/1101/video/intro.mp4
-- video not converted yet: media/1101/video/outro.mp4
-### Lesson 12 — When is the next meeting?
-- video not converted yet: media/1201/video/intro.mp4
-- video not converted yet: media/1201/video/dialog.mp4
-- video not converted yet: media/1201/video/outro.mp4
-### Lesson 13 — Niklas’ vacation plans
-- video not converted yet: media/1301/video/intro.mp4
-- video not converted yet: media/1301/video/dialog.mp4
-- video not converted yet: media/1301/video/outro.mp4
-### Lesson 14 — Where’s the restroom?
-- video not converted yet: media/1401/video/intro.mp4
-- video not converted yet: media/1401/video/dialog.mp4
-- video not converted yet: media/1401/video/outro.mp4
-### Lesson 15 — Miscellaneous phrases
-- video not converted yet: media/1501/video/intro.mp4
-- video not converted yet: media/1501/video/dialog.mp4
-- video not converted yet: media/1501/video/outro.mp4
-### Lesson 16 — Miscellaneous phrases
-- video not converted yet: media/1601/video/intro.mp4
-- video not converted yet: media/1601/video/dialog.mp4
-- video not converted yet: media/1601/video/outro.mp4
-### Lesson 17 — Do you want to go to the museum?
-- video not converted yet: media/1701/video/intro.mp4
-- video not converted yet: media/1701/video/dialog.mp4
-- video not converted yet: media/1701/video/outro.mp4
-### Lesson 18 — Can you buy something for me?
-- video not converted yet: media/1801/video/intro.mp4
-- video not converted yet: media/1801/video/dialog.mp4
-- video not converted yet: media/1801/video/outro.mp4
-### Lesson 19 — What are you doing tomorrow?
-- video not converted yet: media/1901/video/intro.mp4
-- video not converted yet: media/1901/video/dialog.mp4
-- video not converted yet: media/1901/video/outro.mp4
-### Lesson 20 — Review Session
-- video not converted yet: media/2001/video/intro.mp4
-- video not converted yet: media/2001/video/outro.mp4
-### Lesson 21 — A meal at the restaurant
-- video not converted yet: media/2101/video/intro.mp4
-- video not converted yet: media/2101/video/dialog.mp4
-- video not converted yet: media/2101/video/outro.mp4
-### Lesson 22 — At the car rental
-- video not converted yet: media/2201/video/intro.mp4
-- video not converted yet: media/2201/video/dialog.mp4
-- video not converted yet: media/2201/video/outro.mp4
-### Lesson 23 — At the cellphone store
-- video not converted yet: media/2301/video/intro.mp4
-- video not converted yet: media/2301/video/dialog.mp4
-- video not converted yet: media/2301/video/outro.mp4
-### Lesson 24 — Oliver’s new job
-- video not converted yet: media/2401/video/intro.mp4
-- video not converted yet: media/2401/video/dialog.mp4
-- video not converted yet: media/2401/video/outro.mp4
-### Lesson 25 — Special Review Session on Cases
-- video not converted yet: media/2501/video/intro.mp4
-- video not converted yet: media/2501/video/dialog.mp4
-- video not converted yet: media/2501/video/outro.mp4
-### Lesson 26 — Review Session
-- video not converted yet: media/2601/video/intro.mp4
-- video not converted yet: media/2601/video/outro.mp4
-### Lesson 27 — Planning a birthday party
-- video not converted yet: media/2701/video/intro.mp4
-- video not converted yet: media/2701/video/dialog.mp4
-- video not converted yet: media/2701/video/outro.mp4
-### Lesson 28 — Where can I send a package?
-- video not converted yet: media/2801/video/intro.mp4
-- video not converted yet: media/2801/video/dialog.mp4
-- video not converted yet: media/2801/video/outro.mp4
-### Lesson 29 — At the pharmacy
-- video not converted yet: media/2901/video/intro.mp4
-- video not converted yet: media/2901/video/dialog.mp4
-- video not converted yet: media/2901/video/outro.mp4
-### Lesson 30 — General Review Session
-- video not converted yet: media/3001/video/intro.mp4
-- video not converted yet: media/3001/video/dialog.mp4
-- video not converted yet: media/3001/video/outro.mp4

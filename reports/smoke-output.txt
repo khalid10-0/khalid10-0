@@ -1,0 +1,33 @@
+# resume / mistakes
+01 Do you have cookies?: steps=127 drills=12
+02 Ordering lunch: steps=137 drills=13
+03 Shopping for bags: steps=105 drills=12
+04 Looking for a good gift: steps=113 drills=13
+05 Going to the restaurant: steps=92 drills=12
+06 Review Session: steps=237 drills=13
+07 A game at the stadium: steps=108 drills=12
+08 Buying plane tickets to Cologne: steps=131 drills=13
+09 What did you do yesterday?: steps=126 drills=12
+10 Where’s Julia?: steps=116 drills=13
+11 Review Session: steps=206 drills=12
+12 When is the next meeting?: steps=126 drills=13
+13 Niklas’ vacation plans: steps=117 drills=12
+14 Where’s the restroom?: steps=114 drills=13
+15 Miscellaneous phrases: steps=126 drills=12
+16 Miscellaneous phrases: steps=212 drills=13
+17 Do you want to go to the museum?: steps=104 drills=12
+18 Can you buy something for me?: steps=127 drills=13
+19 What are you doing tomorrow?: steps=107 drills=12
+20 Review Session: steps=225 drills=13
+21 A meal at the restaurant: steps=106 drills=12
+22 At the car rental: steps=129 drills=13
+23 At the cellphone store: steps=97 drills=12
+24 Oliver’s new job: steps=107 drills=13
+25 Special Review Session on Cases: steps=205 drills=12
+26 Review Session: steps=217 drills=13
+27 Planning a birthday party: steps=95 drills=12
+28 Where can I send a package?: steps=106 drills=13
+29 At the pharmacy: steps=93 drills=12
+30 General Review Session: steps=300 drills=13
+
+4078/4078 checks passed
