@@ -1,0 +1,13 @@
+# Dependencies and local tooling
+node_modules/
+
+# Fluenz course content (audio, images, video, extracted lesson data) is commercially copyrighted.
+# It is excluded by default so it can never be pushed to a public repository / public website by accident.
+# To publish it deliberately, remove these lines (see README.md, "Publishing").
+public/media/
+public/data/
+
+# Test output and temporary files
+test/shots*/
+*.part.mp4
+*.log

@@ -1,0 +1,11 @@
+import puppeteer from 'puppeteer-core';
+const b = await puppeteer.launch({ executablePath: 'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe', headless: true, args: ['--no-sandbox'] });
+const p = await b.newPage();
+p.on('console', (m) => console.log('console:', m.text()));
+await p.evaluateOnNewDocument(() => { window.__log = []; HTMLMediaElement.prototype.play = function () { window.__log.push(this.getAttribute('src') + ' | ' + this.src); return Promise.resolve(); }; });
+await p.goto('http://localhost:8080/#/drill/8', { waitUntil: 'networkidle0' });
+await new Promise((r) => setTimeout(r, 600));
+console.log(await p.evaluate(() => JSON.stringify(window.__log)));
+console.log(await p.$eval('#app', (e) => e.innerText.slice(0, 200)));
+console.log(await p.evaluate(() => document.querySelector('.card')?.outerHTML.slice(0, 300)));
+await b.close();
